@@ -1,6 +1,6 @@
 {
   "phase": "P2",
-  "built_at_utc": "2026-12-01T01:23:14.111691+00:00",
+  "built_at_utc": "2026-12-02T10:21:33.815819+00:00",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "max_chunk_tokens": 480,
   "overlap_tokens": 80,
@@ -11,5 +11,5 @@
   "vector_dim": 384,
   "faiss_index_type": "IndexFlatIP",
   "embedding_normalize": true,
-  "chunk_fingerprint_sha256": "c7aefb8f7d460384e1917c7ff7aeb7c0b4de67377a137a711425bf0db4cc10f2"
+  "chunk_fingerprint_sha256": "3d01b155d65e0599c90966c46e3e413cac9da2e42b4d9b3bf39d19014fc65c0e"
 }
