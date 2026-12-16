@@ -1,15 +1,15 @@
 {
   "phase": "P2",
-  "built_at_utc": "2026-12-16T05:44:54.337827+00:00",
+  "built_at_utc": "2026-12-16T20:59:13.385735+00:00",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "max_chunk_tokens": 480,
   "overlap_tokens": 80,
   "min_chunk_chars": 32,
   "normalized_source_dir": "/home/runner/work/RAG_based_Invest_ChatBot/RAG_based_Invest_ChatBot/data/phase1/normalized/groww-hdfc-pilot-v1__422a8bf8c13836c8",
   "index_out_dir": "/home/runner/work/RAG_based_Invest_ChatBot/RAG_based_Invest_ChatBot/data/phase2/index/groww-hdfc-pilot-v1__422a8bf8c13836c8",
-  "chunk_count": 1644,
+  "chunk_count": 1650,
   "vector_dim": 384,
   "faiss_index_type": "IndexFlatIP",
   "embedding_normalize": true,
-  "chunk_fingerprint_sha256": "1d02697bd79ee559ba51493eee129c4becdcb763d78f8c50322d79f80068cb54"
+  "chunk_fingerprint_sha256": "3c9e93eda537da99184603b0662f8f6ab53919d0d2ff7645f74b4cd193b461e7"
 }
